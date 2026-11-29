@@ -23,6 +23,8 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) (err error) {
 	theme := flags.String("theme", "vitesse-dark", "Color theme")
 	lang := flags.String("lang", "", "Language (otherwise inferred from file extension)")
 	format := flags.String("format", "ansi", "Output format: ansi, html, hast, tokens")
+	aliasPrefix := flags.String("alias-prefix", "", "List only language aliases starting with this prefix")
+	themePrefix := flags.String("theme-prefix", "", "List only theme names starting with this prefix")
 	listThemes := flags.Bool("list-themes", false, "List available themes")
 	listLangs := flags.Bool("list-langs", false, "List available languages")
 	version := flags.Bool("version", false, "Print version")
@@ -41,22 +43,30 @@ func run(args []string, stdin io.Reader, stdout, stderr io.Writer) (err error) {
 		_, err = fmt.Fprintln(stdout, shiki.Version)
 		return err
 	}
-	if *listThemes {
+	if *listThemes || *themePrefix != "" {
 		for _, t := range shiki.BundledThemes() {
+			if !strings.HasPrefix(strings.ToLower(t.ID), strings.ToLower(*themePrefix)) {
+				continue
+			}
 			if _, err = fmt.Fprintln(stdout, t.ID); err != nil {
 				return err
 			}
 		}
 		return nil
 	}
-	if *listLangs {
-		for _, l := range shiki.BundledLanguages() {
-			if _, err = fmt.Fprintln(stdout, l.ID); err != nil {
-				return err
+	if *listLangs || *aliasPrefix != "" {
+		if *aliasPrefix == "" {
+			for _, l := range shiki.BundledLanguages() {
+				if _, err = fmt.Fprintln(stdout, l.ID); err != nil {
+					return err
+				}
 			}
 		}
 		for _, l := range shiki.BundledLanguages() {
 			for _, alias := range l.Aliases {
+				if !strings.HasPrefix(strings.ToLower(alias), strings.ToLower(*aliasPrefix)) {
+					continue
+				}
 				if _, err = fmt.Fprintln(stdout, alias); err != nil {
 					return err
 				}
