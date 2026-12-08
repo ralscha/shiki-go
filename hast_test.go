@@ -27,3 +27,18 @@ func TestHASTReferenceParity(t *testing.T) {
 		})
 	}
 }
+
+func TestHASTRawTextInSVGIntegrationPoints(t *testing.T) {
+	for _, tag := range []string{"desc", "foreignObject", "title"} {
+		t.Run(tag, func(t *testing.T) {
+			node := Element("svg", nil,
+				Element(tag, nil, Element("iframe", nil, Text("<&"))),
+				Element("style", nil, Text("<&")),
+			)
+			want := "<svg><" + tag + "><iframe><&</iframe></" + tag + "><style>&#x3C;&#x26;</style></svg>"
+			if got := HASTToHTML(node); got != want {
+				t.Errorf("got %q, want %q", got, want)
+			}
+		})
+	}
+}

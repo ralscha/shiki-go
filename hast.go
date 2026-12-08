@@ -255,7 +255,10 @@ func SerializeHAST(root *Node, o HASTOptions) (string, error) {
 		case "root":
 			return all(n, svg)
 		case "text", "raw":
-			if n.Type == "raw" && o.AllowDangerousHTML || parent != nil && parent.Type == "element" && (parent.TagName == "script" || parent.TagName == "style") {
+			if n.Type == "raw" && o.AllowDangerousHTML {
+				return n.Value, nil
+			}
+			if !svg && hastTag(parent, "iframe", "noembed", "noframes", "plaintext", "script", "style", "xmp") {
 				return n.Value, nil
 			}
 			return encodeHAST(n.Value, "<&", false, o.CharacterReferences), nil
@@ -310,7 +313,9 @@ func SerializeHAST(root *Node, o HASTOptions) (string, error) {
 		if !wasSVG && n.TagName == "template" {
 			contentNode = n.Content
 		}
-		content, err := all(contentNode, svg)
+		// Children of SVG integration points are serialized in the HTML namespace.
+		childSVG := svg && !hastTag(n, "desc", "foreignObject", "title")
+		content, err := all(contentNode, childSVG)
 		if err != nil {
 			return "", err
 		}

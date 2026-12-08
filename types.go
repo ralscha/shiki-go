@@ -15,7 +15,7 @@ const (
 	// Version is the shiki-go release version.
 	Version = "1.0.3"
 	// ShikiVersion is the upstream Shiki compatibility target.
-	ShikiVersion = "4.6.0"
+	ShikiVersion = "4.6.1"
 )
 
 type Language = textmate.Grammar

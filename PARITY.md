@@ -1,8 +1,8 @@
 # Shiki compatibility
 
 The implemented target is the **native Go library and CLI surface of Shiki
-4.6.0**, using reference checkout
-`167a38fea19cfa92b760ba36e157589ca5801274`.
+4.6.1**, using reference checkout
+`9559fb4e7ede636cb6cf0918ad4958f321fa9e36`.
 
 The Go implementation runs without Node.js or cgo. It uses the upstream
 Oniguruma WebAssembly binary through wazero and embeds the complete language
@@ -65,16 +65,12 @@ On Windows amd64 with Go 1.27.4:
 - `go run ./tools build --tool all --all`: CLI and development-tool builds
   with `CGO_ENABLED=0` for Windows, Linux, and macOS on amd64 and arm64.
 - Fixture/asset regeneration: passed using `go run ./tools generate`.
-- Shiki 4.6.0: regenerated assets and reference fixtures, updated injection
-  refresh behavior, aligned streaming offsets and CRLF handling, and converted
-  single-theme token styles to CSS classes. Native regression tests cover late
-  injections and streaming offsets across clone, close, and clear operations.
+- The Shiki 4.6.1 fixtures cover text escaping in SVG `script` and `style`
+  elements. A native regression test covers HTML raw text inside SVG
+  integration points.
 
-Linux and macOS binaries were cross-compiled, not executed on those operating
-systems in this workspace. The local Go race detector was not run because no C
-compiler is installed. The included CI workflow runs tests and vet on Windows,
-Linux, and macOS, plus the race detector on Linux; that remote workflow has not
-been executed here.
+GitHub Actions runs the test suite, vet, and builds on Windows, Linux, and
+macOS. A separate Linux job runs the race detector.
 
 ## Native API adaptations and boundaries
 

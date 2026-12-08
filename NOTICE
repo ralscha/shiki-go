@@ -1,4 +1,4 @@
-shiki-go implements the native library and CLI functionality of Shiki 4.6.0.
+shiki-go implements the native library and CLI functionality of Shiki 4.6.1.
 
 This project includes Go translations of Shiki and vscode-textmate algorithms,
 the upstream TextMate grammars and themes, the unmodified Oniguruma WebAssembly
@@ -6,7 +6,7 @@ binary, and HAST property metadata. It also reproduces behavior from Shiki's
 transformers, colorized-brackets, stream, and CLI packages, hast-util-to-html,
 property-information, stringify-entities, and ansis.
 
-Shiki reference commit: 167a38fea19cfa92b760ba36e157589ca5801274
+Shiki reference commit: 9559fb4e7ede636cb6cf0918ad4958f321fa9e36
 https://github.com/shikijs/shiki
 
 Copyright and license notices for these components and their incorporated
