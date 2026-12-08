@@ -3679,6 +3679,7 @@
         [
           {
             "content": "**bold**",
+            "offset": 0,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -3688,11 +3689,11 @@
                 "color": "#24292E",
                 "fontStyle": 2
               }
-            },
-            "offset": 0
+            }
           },
           {
             "content": " ",
+            "offset": 8,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -3702,11 +3703,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 8
+            }
           },
           {
             "content": "*italic*",
+            "offset": 9,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -3716,11 +3717,11 @@
                 "color": "#24292E",
                 "fontStyle": 1
               }
-            },
-            "offset": 9
+            }
           },
           {
             "content": " ",
+            "offset": 17,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -3730,11 +3731,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 17
+            }
           },
           {
             "content": "`code`",
+            "offset": 18,
             "variants": {
               "dark": {
                 "color": "#79B8FF",
@@ -3744,14 +3745,14 @@
                 "color": "#005CC5",
                 "fontStyle": 0
               }
-            },
-            "offset": 18
+            }
           }
         ],
         [],
         [
           {
             "content": "text",
+            "offset": 26,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -3761,8 +3762,7 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 26
+            }
           }
         ]
       ]
@@ -3860,6 +3860,7 @@
         [
           {
             "content": "**bold**",
+            "offset": 0,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -3869,11 +3870,11 @@
                 "color": "#24292E",
                 "fontStyle": 2
               }
-            },
-            "offset": 0
+            }
           },
           {
             "content": " ",
+            "offset": 8,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -3883,11 +3884,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 8
+            }
           },
           {
             "content": "*italic*",
+            "offset": 9,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -3897,11 +3898,11 @@
                 "color": "#24292E",
                 "fontStyle": 1
               }
-            },
-            "offset": 9
+            }
           },
           {
             "content": " ",
+            "offset": 17,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -3911,11 +3912,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 17
+            }
           },
           {
             "content": "`code`",
+            "offset": 18,
             "variants": {
               "dark": {
                 "color": "#79B8FF",
@@ -3925,14 +3926,14 @@
                 "color": "#005CC5",
                 "fontStyle": 0
               }
-            },
-            "offset": 18
+            }
           }
         ],
         [],
         [
           {
             "content": "text",
+            "offset": 26,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -3942,8 +3943,7 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 26
+            }
           }
         ]
       ]
@@ -4046,6 +4046,7 @@
         [
           {
             "content": "**bold**",
+            "offset": 0,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4055,11 +4056,11 @@
                 "color": "#24292E",
                 "fontStyle": 2
               }
-            },
-            "offset": 0
+            }
           },
           {
             "content": " ",
+            "offset": 8,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4069,11 +4070,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 8
+            }
           },
           {
             "content": "*italic*",
+            "offset": 9,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4083,11 +4084,11 @@
                 "color": "#24292E",
                 "fontStyle": 1
               }
-            },
-            "offset": 9
+            }
           },
           {
             "content": " ",
+            "offset": 17,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4097,11 +4098,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 17
+            }
           },
           {
             "content": "`code`",
+            "offset": 18,
             "variants": {
               "dark": {
                 "color": "#79B8FF",
@@ -4111,14 +4112,14 @@
                 "color": "#005CC5",
                 "fontStyle": 0
               }
-            },
-            "offset": 18
+            }
           }
         ],
         [],
         [
           {
             "content": "text",
+            "offset": 26,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4128,8 +4129,7 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 26
+            }
           }
         ]
       ]
@@ -4216,6 +4216,7 @@
         [
           {
             "content": "**bold**",
+            "offset": 0,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4225,11 +4226,11 @@
                 "color": "#24292E",
                 "fontStyle": 2
               }
-            },
-            "offset": 0
+            }
           },
           {
             "content": " ",
+            "offset": 8,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4239,11 +4240,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 8
+            }
           },
           {
             "content": "*italic*",
+            "offset": 9,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4253,11 +4254,11 @@
                 "color": "#24292E",
                 "fontStyle": 1
               }
-            },
-            "offset": 9
+            }
           },
           {
             "content": " ",
+            "offset": 17,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4267,11 +4268,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 17
+            }
           },
           {
             "content": "`code`",
+            "offset": 18,
             "variants": {
               "dark": {
                 "color": "#79B8FF",
@@ -4281,14 +4282,14 @@
                 "color": "#005CC5",
                 "fontStyle": 0
               }
-            },
-            "offset": 18
+            }
           }
         ],
         [],
         [
           {
             "content": "text",
+            "offset": 26,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4298,8 +4299,7 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 26
+            }
           }
         ]
       ]
@@ -4387,6 +4387,7 @@
         [
           {
             "content": "**bold**",
+            "offset": 0,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4396,11 +4397,11 @@
                 "color": "#24292E",
                 "fontStyle": 2
               }
-            },
-            "offset": 0
+            }
           },
           {
             "content": " ",
+            "offset": 8,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4410,11 +4411,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 8
+            }
           },
           {
             "content": "*italic*",
+            "offset": 9,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4424,11 +4425,11 @@
                 "color": "#24292E",
                 "fontStyle": 1
               }
-            },
-            "offset": 9
+            }
           },
           {
             "content": " ",
+            "offset": 17,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4438,11 +4439,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 17
+            }
           },
           {
             "content": "`code`",
+            "offset": 18,
             "variants": {
               "dark": {
                 "color": "#79B8FF",
@@ -4452,14 +4453,14 @@
                 "color": "#005CC5",
                 "fontStyle": 0
               }
-            },
-            "offset": 18
+            }
           }
         ],
         [],
         [
           {
             "content": "text",
+            "offset": 26,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4469,8 +4470,7 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 26
+            }
           }
         ]
       ]
@@ -4567,6 +4567,7 @@
         [
           {
             "content": "**bold**",
+            "offset": 0,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4576,11 +4577,11 @@
                 "color": "#24292E",
                 "fontStyle": 2
               }
-            },
-            "offset": 0
+            }
           },
           {
             "content": " ",
+            "offset": 8,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4590,11 +4591,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 8
+            }
           },
           {
             "content": "*italic*",
+            "offset": 9,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4604,11 +4605,11 @@
                 "color": "#24292E",
                 "fontStyle": 1
               }
-            },
-            "offset": 9
+            }
           },
           {
             "content": " ",
+            "offset": 17,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4618,11 +4619,11 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 17
+            }
           },
           {
             "content": "`code`",
+            "offset": 18,
             "variants": {
               "dark": {
                 "color": "#79B8FF",
@@ -4632,14 +4633,14 @@
                 "color": "#005CC5",
                 "fontStyle": 0
               }
-            },
-            "offset": 18
+            }
           }
         ],
         [],
         [
           {
             "content": "text",
+            "offset": 26,
             "variants": {
               "dark": {
                 "color": "#E1E4E8",
@@ -4649,8 +4650,7 @@
                 "color": "#24292E",
                 "fontStyle": 0
               }
-            },
-            "offset": 26
+            }
           }
         ]
       ]
@@ -4745,6 +4745,7 @@
         [
           {
             "content": "const",
+            "offset": 0,
             "variants": {
               "light": {
                 "color": "#F97583",
@@ -4754,11 +4755,11 @@
                 "color": "#F97583",
                 "fontStyle": 0
               }
-            },
-            "offset": 0
+            }
           },
           {
             "content": " ",
+            "offset": 5,
             "variants": {
               "light": {
                 "color": "#E1E4E8",
@@ -4768,11 +4769,11 @@
                 "color": "#E1E4E8",
                 "fontStyle": 0
               }
-            },
-            "offset": 5
+            }
           },
           {
             "content": "x",
+            "offset": 6,
             "variants": {
               "light": {
                 "color": "#79B8FF",
@@ -4782,11 +4783,11 @@
                 "color": "#79B8FF",
                 "fontStyle": 0
               }
-            },
-            "offset": 6
+            }
           },
           {
             "content": " ",
+            "offset": 7,
             "variants": {
               "light": {
                 "color": "#E1E4E8",
@@ -4796,11 +4797,11 @@
                 "color": "#E1E4E8",
                 "fontStyle": 0
               }
-            },
-            "offset": 7
+            }
           },
           {
             "content": "=",
+            "offset": 8,
             "variants": {
               "light": {
                 "color": "#F97583",
@@ -4810,11 +4811,11 @@
                 "color": "#F97583",
                 "fontStyle": 0
               }
-            },
-            "offset": 8
+            }
           },
           {
             "content": " ",
+            "offset": 9,
             "variants": {
               "light": {
                 "color": "#E1E4E8",
@@ -4824,11 +4825,11 @@
                 "color": "#E1E4E8",
                 "fontStyle": 0
               }
-            },
-            "offset": 9
+            }
           },
           {
             "content": "1",
+            "offset": 10,
             "variants": {
               "light": {
                 "color": "#79B8FF",
@@ -4838,8 +4839,7 @@
                 "color": "#79B8FF",
                 "fontStyle": 0
               }
-            },
-            "offset": 10
+            }
           }
         ]
       ]

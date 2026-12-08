@@ -1,7 +1,7 @@
 # shiki-go
 
 A native Go library and CLI implementing Shiki's TextMate syntax highlighting.
-The compatibility target is **Shiki 4.6.0**. All 242 public languages, supporting
+The compatibility target is **Shiki 4.6.1**. All 242 public languages, supporting
 grammars, 65 themes, and the Oniguruma WebAssembly binary are embedded.
 
 Building from source requires **Go 1.27.4 or newer**. Highlighting runs
@@ -133,7 +133,7 @@ Errors are returned using Go's usual `(result, error)` convention.
 returns an explicit error for malformed nodes. `RawStyle` preserves literal CSS
 declarations, and token JSON decoding supports both string and object styles.
 `Version` reports the shiki-go release (`1.0.3`), while `ShikiVersion` reports
-the compatible upstream Shiki release (`4.6.0`).
+the compatible upstream Shiki release (`4.6.1`).
 
 ### Multiple themes
 

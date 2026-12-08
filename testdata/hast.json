@@ -3271,7 +3271,7 @@
     "options": {
       "space": "svg"
     },
-    "html": "<script>a < b && c > d</script>"
+    "html": "<script>a &#x3C; b &#x26;&#x26; c > d</script>"
   },
   {
     "name": "hast-6-141",
@@ -3666,7 +3666,7 @@
     "options": {
       "space": "svg"
     },
-    "html": "<style>a > b { content: \"<&>\" }</style>"
+    "html": "<style>a > b { content: \"&#x3C;&#x26;>\" }</style>"
   },
   {
     "name": "hast-7-162",
